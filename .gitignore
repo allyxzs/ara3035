@@ -1,0 +1,24 @@
+# ARA 3035 — Dreamer · Creatures (local-first, no build step)
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local tooling / test artefacts
+node_modules/
+coverage/
+*.log
+npm-debug.log*
+.env
+.env.local
+
+# Temporary exports
+tmp/
+*.tmp
+*.bak
